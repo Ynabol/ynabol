@@ -1,0 +1,76 @@
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    margin: 150px;
+}
+.mad{
+    display: flex;
+    gap: 30px;
+}
+.mad a{
+    color: black;
+    font-size: 20px;
+    text-transform: capitalize;
+}
+.first-content {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    width: 80%;
+    align-items: center;
+     margin-left: 50px ;
+    padding: 50px;
+}
+.cont{
+    flex: 1;
+    padding-right: 50px;
+    align-items: center;
+}
+.cont h1{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.cont p{
+    color: #555;
+    margin-bottom: 20px;
+}
+.email-form{
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+.email-form input{
+    padding: 20px 100px;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin: 1px;
+    
+}
+.email-form button{
+    padding: 15px 40px;
+    border: none;
+    background-color: rgb(76, 76, 166);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+.cont8{
+    width: 400px;
+    height: 200px;
+    margin-right: 40px;
+}
+.second-container{
+    margin-top: 1000px;
+    margin-left: 200px;
+    display: flex;
+}
+
+
